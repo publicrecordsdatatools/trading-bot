@@ -70,3 +70,7 @@
 {"time": "2026-11-27T02:24:17.313829+00:00", "event": "skip", "reason": "market closed"}
 {"time": "2026-11-28T02:10:01.779380+00:00", "event": "skip", "reason": "market closed"}
 {"time": "2026-12-01T09:05:24.790365+00:00", "event": "skip", "reason": "market closed"}
+{"time": "2026-12-02T15:47:26.259036+00:00", "event": "order", "mode": "paper", "id": "bc84205b-174b-4dfa-bd12-200556dccccf", "symbol": "XLE", "side": "sell", "qty": 4.966, "price": 64.13500213623047}
+{"time": "2026-12-02T15:47:26.272610+00:00", "event": "order", "mode": "paper", "id": "32ddb5cd-45fb-4b66-bdb6-24914e101652", "symbol": "XLP", "side": "sell", "qty": 3.565, "price": 91.44000244140625}
+{"time": "2026-12-02T15:47:26.282429+00:00", "event": "order", "mode": "paper", "id": "6d3f6d10-c327-452f-ac3e-55a87f77771a", "symbol": "XLV", "side": "sell", "qty": 1.797, "price": 184.22000122070312}
+{"time": "2026-12-02T15:47:26.356401+00:00", "event": "order_error", "order": {"symbol": "IEF", "side": "buy", "qty": 10.797, "price": 90.47393798828125}, "error": "{\"buying_power\":\"1.4\",\"code\":40310000,\"cost_basis\":\"976.92\",\"message\":\"insufficient buying power\"}"}
