@@ -74,3 +74,4 @@
 {"time": "2026-12-02T15:47:26.272610+00:00", "event": "order", "mode": "paper", "id": "32ddb5cd-45fb-4b66-bdb6-24914e101652", "symbol": "XLP", "side": "sell", "qty": 3.565, "price": 91.44000244140625}
 {"time": "2026-12-02T15:47:26.282429+00:00", "event": "order", "mode": "paper", "id": "6d3f6d10-c327-452f-ac3e-55a87f77771a", "symbol": "XLV", "side": "sell", "qty": 1.797, "price": 184.22000122070312}
 {"time": "2026-12-02T15:47:26.356401+00:00", "event": "order_error", "order": {"symbol": "IEF", "side": "buy", "qty": 10.797, "price": 90.47393798828125}, "error": "{\"buying_power\":\"1.4\",\"code\":40310000,\"cost_basis\":\"976.92\",\"message\":\"insufficient buying power\"}"}
+{"time": "2026-12-03T20:18:35.581121+00:00", "event": "order_error", "order": {"symbol": "IEF", "side": "buy", "qty": 10.805, "price": 90.41000366210938}, "error": "{\"buying_power\":\"976.89\",\"code\":40310000,\"cost_basis\":\"977\",\"message\":\"insufficient buying power\"}"}
