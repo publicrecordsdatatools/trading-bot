@@ -77,3 +77,4 @@
 {"time": "2026-12-03T20:18:35.581121+00:00", "event": "order_error", "order": {"symbol": "IEF", "side": "buy", "qty": 10.805, "price": 90.41000366210938}, "error": "{\"buying_power\":\"976.89\",\"code\":40310000,\"cost_basis\":\"977\",\"message\":\"insufficient buying power\"}"}
 {"time": "2026-12-04T10:25:28.309442+00:00", "event": "skip", "reason": "market closed"}
 {"time": "2026-12-05T02:04:57.439132+00:00", "event": "skip", "reason": "market closed"}
+{"time": "2026-12-08T06:33:10.958410+00:00", "event": "skip", "reason": "market closed"}
